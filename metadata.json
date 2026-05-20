@@ -1,0 +1,6 @@
+{
+  "name": "Nobru Buffet",
+  "description": "Buffet gastronômico completo com especialidade e assinatura em comida japonesa premium para casamentos, corporativos e eventos sociais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
